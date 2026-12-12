@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	core_logger "github.com/Isaak-oss/Chattix-golang.git/core/logger"
-	core_http_server "github.com/Isaak-oss/Chattix-golang.git/core/transport/http/server"
+	core_logger "github.com/Isaak-oss/Chattix-golang.git/internal/core/logger"
+	core_http_server "github.com/Isaak-oss/Chattix-golang.git/internal/core/transport/http/server"
 )
 
 func main() {
@@ -27,7 +27,7 @@ func main() {
 
 	time.Sleep(2 * time.Second)
 
-	if err := server.Shutdown(ctx); err != nil {
+	if err := server.Shutdown(ctx, logger); err != nil {
 		panic(err)
 	}
 

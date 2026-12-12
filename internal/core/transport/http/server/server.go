@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	core_logger "github.com/Isaak-oss/Chattix-golang.git/core/logger"
+	core_logger "github.com/Isaak-oss/Chattix-golang.git/internal/core/logger"
 	"go.uber.org/zap"
 )
 
